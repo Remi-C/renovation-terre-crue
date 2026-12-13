@@ -40,13 +40,13 @@ TERMES = RACINE / "outils" / "termes_interdits.txt"
 # en connaissance de cause).
 EXT_TEXTE = {".md", ".txt", ".csv", ".json", ".toml", ".cff", ".py", ".sh", ".lua", ".html", ".css", ".svg", ".yml",
              ".yaml", ".conf"}
-EXT_IMAGES = {".jpg", ".jpeg", ".png"}
+EXT_IMAGES = {".jpg", ".jpeg", ".png", ".gif"}   # .gif : animations des sujets (figures/fig_*.gif)
 EXT_OFFICE = {".docx"}
 SANS_EXTENSION = {"Makefile", "LICENSE", "LICENSE-code", ".gitignore", ".nojekyll"}
 PDF_PERMIS = (re.compile(r"^[^/]+/papier/pdf/[^/]+\.pdf$"), re.compile(r"^docs/[^/]+/telechargements/[^/]+\.pdf$"))
 INFO_PERMISE = {"dpi", "gamma", "transparency", "srgb", "progressive", "progression", "jfif", "jfif_version",
                 "jfif_unit", "jfif_density", "adobe", "adobe_transform", "aspect", "interlace", "duration", "loop",
-                "background", "version", "optimize"}
+                "background", "version", "optimize", "extension"}   # extension : bloc de boucle des GIF animés
 ATTENDUS = ("README.md", "LICENSE", "LICENSE-code", "CITATION.cff", ".zenodo.json", ".gitignore", "Makefile",
             "docs/index.html", "docs/en/index.html", "docs/.nojekyll", "outils/publication.conf")
 

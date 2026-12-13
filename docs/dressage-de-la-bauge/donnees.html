@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Données et code · Rénovation en terre crue</title>
+<meta name="description" content="Retours d’expérience d’un particulier
+sur la rénovation du bâti en terre crue : essais, relevés, code et
+photos.">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="en" href="../en/dressage-de-la-bauge/data.html">
+</head>
+<body>
+<header class="haut">
+  <div class="haut-ligne">
+    <a class="marque" href="../index.html">Rénovation en terre crue</a>
+    <a class="langue" href="../en/dressage-de-la-bauge/data.html" hreflang="en" lang="en">English</a>
+  </div>
+  <p class="fil"><a href="../index.html">Accueil</a> › Dresser la terre
+à sec</p>
+  <nav class="menu" aria-label="Menu principal">
+    <a href="index.html">Présentation</a>
+    <a href="papier.html">Le papier</a>
+    <a href="donnees.html" aria-current="page">Données et code</a>
+    <a href="photos.html">Photos</a>
+  </nav>
+</header>
+<main>
+<h1 class="titre">Données et code</h1>
+<p>Ce sujet ne publie pas de relevés : ce sont des idées, pas encore
+essayées. Le dossier <a
+href="https://github.com/Remi-C/renovation-terre-crue/tree/main/dressage-de-la-bauge"><code>dressage-de-la-bauge/</code></a>
+du dépôt GitHub contient le code des dessins. Texte et figures sous
+licence CC BY 4.0 ; code sous licence MIT.</p>
+<h2 id="le-code">Le code</h2>
+<p>Python 3 ; dessins au trait tremblé générés par script, rendus avec
+<code>rsvg-convert</code>, animations assemblées avec
+<code>ffmpeg</code>. Ce sont des schémas de principe : le relief et le
+fruit du mur y sont exagérés pour se voir. Depuis la racine du dépôt
+:</p>
+<pre><code>python3 dressage-de-la-bauge/code/figures_dressage.py   # les trois techniques (français et anglais)
+make construire                                         # tout, plus ce site</code></pre>
+<h2 id="les-figures">Les figures</h2>
+<figure>
+<img src="figures/fig_pont_en_action.svg" loading="lazy"
+alt="Le pont roule sur deux montants posés d’aplomb ; la meuleuse à disque diamant enlève la terre qui dépasse, toujours au même plan. (fig_pont_en_action)" />
+<figcaption aria-hidden="true">Le pont roule sur deux montants posés
+d’aplomb ; la meuleuse à disque diamant enlève la terre qui dépasse,
+toujours au même plan. (<code>fig_pont_en_action</code>)</figcaption>
+</figure>
+<figure>
+<img src="figures/fig_methode1_montant_provisoire.svg" loading="lazy"
+alt="Technique 1, poser un montant au plan : montant provisoire réglé d’aplomb sur deux équerres, traîneau qui creuse la saignée, montant définitif posé, provisoire retiré. (fig_methode1_montant_provisoire)" />
+<figcaption aria-hidden="true">Technique 1, poser un montant au plan :
+montant provisoire réglé d’aplomb sur deux équerres, traîneau qui creuse
+la saignée, montant définitif posé, provisoire retiré.
+(<code>fig_methode1_montant_provisoire</code>)</figcaption>
+</figure>
+<figure>
+<img src="figures/fig_methode2_corniche.svg" loading="lazy"
+alt="Technique 2, propager le plan : pont en corniche posé sur deux montants, qui creuse la saignée du montant suivant au même plan. (fig_methode2_corniche)" />
+<figcaption aria-hidden="true">Technique 2, propager le plan : pont en
+corniche posé sur deux montants, qui creuse la saignée du montant
+suivant au même plan. (<code>fig_methode2_corniche</code>)</figcaption>
+</figure>
+<figure>
+<img src="figures/fig_methode3_pont.svg" loading="lazy"
+alt="Technique 3, dresser entre deux montants : pont qui roule sur les montants, meuleuse toujours au même plan, va-et-vient, face d’aplomb et plate. (fig_methode3_pont)" />
+<figcaption aria-hidden="true">Technique 3, dresser entre deux montants
+: pont qui roule sur les montants, meuleuse toujours au même plan,
+va-et-vient, face d’aplomb et plate.
+(<code>fig_methode3_pont</code>)</figcaption>
+</figure>
+<h2 id="citer">Citer</h2>
+<p>Rémi Cura (2026). <em>Dresser la terre à sec.</em> Dans : <em>Rénover
+le bâti en terre crue : retours d’expérience</em>, dépôt de données et
+de code, https://github.com/Remi-C/renovation-terre-crue. DOI :
+10.5281/zenodo.24504812</p>
+</main>
+<footer class="bas">
+  <p>Texte, données, figures et photos : CC BY 4.0. Code : MIT. Rémi
+Cura, 2026.</p>
+  <p>Retours bienvenus :
+<a href="https://github.com/Remi-C/renovation-terre-crue/issues">issues
+GitHub</a> ·
+<a href="https://github.com/Remi-C/renovation-terre-crue">dépôt</a> ·
+<a href="mailto:remi.cura+terre@gmail.com">remi.cura+terre@gmail.com</a></p>
+</footer>
+</body>
+</html>

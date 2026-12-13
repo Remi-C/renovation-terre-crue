@@ -1,5 +1,6 @@
 -- Filtre pandoc : réécrit le chemin des figures et des photos d'un sujet, quel que soit le chemin écrit dans le papier.
--- Une image dont le nom (sans extension) commence par « fig_ » pointe vers figures/<id>.svg sur le site et
+-- Une image dont le nom (sans extension) commence par « fig_ » pointe vers figures/<id>.svg sur le site (sauf une
+-- animation .gif, ou une image de classe « raster », qui gardent leur extension) et
 -- figures/<id>.png dans le .docx (<id> garde son suffixe : fig_x_en pour la figure anglaise) ; une image de photos/ pointe vers photos/<nom>. Métadonnées lues :
 --   prefixe_sujet  préfixe des liens du site vers le dossier du sujet (« » ou « ../../<sujet>/ ») ;
 --   lien_references  adresse de la liste complète des sources dans le dépôt (pour `references.md` cité dans le texte).
@@ -21,9 +22,11 @@ function Image(img)
   local nom = nom_de(img.src)
   local id = nom:gsub("%.[%w]+$", "")
   local html = FORMAT:match("html") ~= nil
+  local ext = nom:match("%.([%w]+)$") or ""
+  local garde = ext == "gif" or img.classes:includes("raster")   -- animation, ou image tramée voulue (police manuscrite)
   if id:match("^fig_") then
     if html then
-      img.src = prefixe .. "figures/" .. id .. ".svg"
+      img.src = prefixe .. "figures/" .. id .. "." .. (garde and ext or "svg")
     else
       img.src = "figures/" .. id .. ".png"
       if not img.attributes.width then img.attributes.width = "16cm" end

@@ -275,7 +275,7 @@ def preparer_docs(liste):
         "edit by hand.*\n", encoding="utf-8")
     shutil.copy(SITE / "style.css", DOCS / "style.css")
     for s in liste:
-        for sous, motifs in (("figures", ("fig_*.svg", "fig_*.png")), ("photos", ("*.jpg",))):
+        for sous, motifs in (("figures", ("fig_*.svg", "fig_*.png", "fig_*.gif")), ("photos", ("*.jpg",))):
             (DOCS / s.id / sous).mkdir(parents=True)
             for motif in motifs:
                 for f in sorted((s.dossier / sous).glob(motif)):

@@ -1,0 +1,36 @@
+# Description du sujet « Dresser la terre à sec », lue par outils/construire.py pour l'accueil du site et les pages du sujet.
+
+ordre = 4
+# Scripts de code/ relancés par `make construire`, dans cet ordre, depuis la racine du dépôt.
+scripts = ["figures_dressage.py"]
+
+[fr]
+titre = "Dresser la terre à sec"
+accroche = "Les murs en terre ne sont ni d'aplomb ni plats, et beaucoup de choses demandent du droit et du plat. Plutôt qu'ajouter de la matière ou caler une nouvelle surface : dresser la terre à sec, avec précision, et trois techniques pour le faire."
+etat = "Idées (13/12/2026) : rien n'est fabriqué ni essayé ; essais des outils à venir."
+
+[en]
+titre = "Dressing earth dry"
+accroche = "Earth walls are neither plumb nor flat, and many things need straight and flat. Rather than adding material or fixing a new surface: dressing the earth dry, accurately, and three techniques to do it."
+etat = "Ideas (13 Dec. 2026): nothing built or tried yet; tool trials to come."
+
+# Figures du sujet (fichiers figures/<id>.png, .svg et .gif, produits par code/) et leur légende sur la page « Données et code ».
+[[figures]]
+id = "fig_pont_en_action"
+fr = "Le pont roule sur deux montants posés d'aplomb ; la meuleuse à disque diamant enlève la terre qui dépasse, toujours au même plan."
+en = "The bridge rides on two studs set plumb; the diamond-disc grinder removes the earth that sticks out, always to the same plane."
+
+[[figures]]
+id = "fig_methode1_montant_provisoire"
+fr = "Technique 1, poser un montant au plan : montant provisoire réglé d'aplomb sur deux équerres, traîneau qui creuse la saignée, montant définitif posé, provisoire retiré."
+en = "Technique 1, setting a stud to the plane: temporary stud set plumb on two brackets, sled cutting the slot, final stud set, temporary stud removed."
+
+[[figures]]
+id = "fig_methode2_corniche"
+fr = "Technique 2, propager le plan : pont en corniche posé sur deux montants, qui creuse la saignée du montant suivant au même plan."
+en = "Technique 2, carrying the plane forward: overhanging bridge resting on two studs, cutting the next stud's slot in the same plane."
+
+[[figures]]
+id = "fig_methode3_pont"
+fr = "Technique 3, dresser entre deux montants : pont qui roule sur les montants, meuleuse toujours au même plan, va-et-vient, face d'aplomb et plate."
+en = "Technique 3, dressing between two studs: bridge riding on the studs, grinder always at the same plane, back and forth, plumb and flat face."
